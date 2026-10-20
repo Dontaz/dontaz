@@ -10,7 +10,8 @@
 
 - [https://dontaz.com/personal-page](https://dontaz.com/personal-page)
 
-## Education / Образование:
+<details>
+<summary>Education / Образование:</summary>
 
 | English 🇺🇸 | Russian 🇷🇺 |
 |---|---|
@@ -18,6 +19,7 @@
 | [Kazan Federal University](https://kpfu.ru/), Institute of Physics, Innovation Studies (Digital Transformation of Enterprises), Master's degree | [Казанский федеральный университет](https://kpfu.ru/), Институт физики, Инноватика (Цифровая трансформация предприятий), магистратура |
 | [Kazan Federal University](https://kpfu.ru/), Institute of Physics, Management of Scientific Projects (R&D Specialist), Professional Retraining | [Казанский федеральный университет](https://kpfu.ru/), Институт физики, Менеджмент научных проектов (Специалист по НИОКР (научно-исследовательским и опытно-конструкторским разработкам)), профессиональная переподготовка |
 | [Cybrary](https://www.cybrary.it/), Certificate of Continuing Education Completion «Cybersecurity Fundamentals» | [Cybrary](https://www.cybrary.it/), сертификат о прохождении программы непрерывного образования «Основы кибербезопасности» |
+</details>
 
 <div align="center">
   <img src="/cat_banner.avif" alt="cat banner" width="1100">
