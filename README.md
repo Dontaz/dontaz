@@ -15,5 +15,5 @@
 <br>
 
 <div align="center">
-  <img src="/cat_banner.avif" alt="cat banner" width="1100">
+  <img src="cat_profile_3.webp" alt="cat banner" width="1100">
 </div>
